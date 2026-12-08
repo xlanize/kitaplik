@@ -1,0 +1,14 @@
+{
+  "name": "Kitaplık",
+  "short_name": "Kitaplık",
+  "description": "Kişisel kitaplık ve okuma takibi",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f1626",
+  "theme_color": "#0f1626",
+  "lang": "tr",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

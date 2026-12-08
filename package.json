@@ -1,0 +1,11 @@
+{
+  "name": "kitaplik",
+  "version": "1.0.0",
+  "description": "Kişisel kitaplık ve okuma takip uygulaması (PWA, Google Sheets senkronizasyonlu)",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "license": "MIT"
+}
